@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.posttodata/posttodata",
+  "title": "PostToData",
+  "description": "Read-only social media data API & Streamable HTTP MCP server for AI agents across 20 live platforms (Reddit, X, Hacker News, TikTok, YouTube transcripts, Xiaohongshu, Douyin, Meta & Google Ad Libraries) with pay-per-call USD pricing and zero social cookies.",
+  "version": "1.1.0",
+  "websiteUrl": "https://posttodata.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://posttodata.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for OAuth clients (Claude, ChatGPT). Otherwise pass Bearer ptd_... API key from https://posttodata.com/dashboard.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
