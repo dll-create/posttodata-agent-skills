@@ -1,5 +1,7 @@
 # PostToData Agent Skills & MCP Examples
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dll-create-posttodata-agent-skills-e780673a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dll-create-posttodata-agent-skills-e780673a)
+
 > **Read-only social media data API & Streamable HTTP MCP server for AI agents across 20 live platforms — pay per successful call from `$0.001`, zero social cookies, hard per-call budget ceilings (`max_price_usd`).**
 
 - **Website**: https://posttodata.com/
