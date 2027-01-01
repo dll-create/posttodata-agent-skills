@@ -1,5 +1,7 @@
 # PostToData Agent Skills & MCP Examples
 
+
+[![PostToData MCP connector](https://glama.ai/mcp/connectors/com.posttodata/posttodata/badges/score.svg)](https://glama.ai/mcp/connectors/com.posttodata/posttodata)
 > **Read-only social media data API & Streamable HTTP MCP server for AI agents across 20 live platforms — pay per successful call from `$0.001`, zero social cookies, hard per-call budget ceilings (`max_price_usd`).**
 
 - **Website**: https://posttodata.com/
